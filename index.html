@@ -1,0 +1,571 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Web-Tech Online Courses</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Header */
+        header {
+            width: 100%;
+            min-height: 80px;
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 60px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #635bdb;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            margin-bottom: 0;
+        }
+
+        nav ul li {
+            font-size: 17px;
+            cursor: pointer;
+            color: #333;
+        }
+
+        nav ul li:hover {
+            color: #635bdb;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .buttons button {
+            padding: 11px 22px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .login {
+            background-color: white;
+            color: #635bdb;
+            border: 1px solid #635bdb !important;
+        }
+
+        .signup {
+            background-color: #635bdb;
+            color: white;
+        }
+
+        /* Carousel */
+        .carousel-item img {
+            height: 400px;
+            width: 75%;
+            object-fit: cover;
+            margin: auto;
+        }
+
+        /* Cards */
+        .card {
+            width: 100%;
+            height: 100%;
+        }
+
+        .card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        /* Footer */
+        footer {
+            padding: 50px 30px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #635bdb !important;
+        }
+
+        .social-icons svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                padding: 15px;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+                padding: 0;
+            }
+
+            .carousel-item img {
+                width: 100%;
+                height: 250px;
+            }
+
+            .buttons {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+            Web_Tech
+        </div>
+
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Courses</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+
+        <div class="buttons">
+            <button class="login">Login</button>
+            <button class="signup">Signup</button>
+        </div>
+
+    </header>
+
+    <!-- Carousel -->
+    <div id="carouselExampleCaptions"
+         class="carousel slide"
+         data-bs-ride="carousel"
+         data-bs-interval="3000">
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+
+            <button type="button"
+                    data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Slide 1"></button>
+
+            <button type="button"
+                    data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+
+            <button type="button"
+                    data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+
+        </div>
+
+        <!-- Carousel Images -->
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+
+                <img src="image/he.png"
+                     class="d-block mx-auto"
+                     alt="First image">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>First Slide</h5>
+                    <p>Welcome to my first image.</p>
+                </div>
+
+            </div>
+
+            <div class="carousel-item">
+
+                <img src="image/kno.jpg"
+                     class="d-block mx-auto"
+                     alt="Second image">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Second Slide</h5>
+                    <p>Welcome to my second image.</p>
+                </div>
+
+            </div>
+
+            <div class="carousel-item">
+
+                <img src="image/nand.jpg"
+                     class="d-block mx-auto"
+                     alt="Third image">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Third Slide</h5>
+                    <p>Welcome to my third image.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Previous Button -->
+        <button class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Previous</span>
+
+        </button>
+
+        <!-- Next Button -->
+        <button class="carousel-control-next"
+                type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Next</span>
+
+        </button>
+
+    </div>
+
+    <br>
+
+    <!-- Cards -->
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card">
+
+                    <img src="image/images.jfif"
+                         class="card-img-top"
+                         alt="Course image">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Python Course</h5>
+
+                        <p class="card-text">
+                            Learn Python programming from basic to advanced level.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card">
+
+                    <img src="image/images (1) - Copy.jfif"
+                         class="card-img-top"
+                         alt="Course image">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Web Development</h5>
+
+                        <p class="card-text">
+                            Learn HTML, CSS, Bootstrap and JavaScript.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card">
+
+                    <img src="image/images (3) - Copy.jfif"
+                         class="card-img-top"
+                         alt="Course image">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Java Course</h5>
+
+                        <p class="card-text">
+                            Learn Java programming and object-oriented concepts.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <h2>Advance Sankranthi</h2>
+    <div class="accordion" id="accordionPanelsStayOpenExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
+                    aria-controls="panelsStayOpen-collapseOne">
+                    About sankranthi
+                </button>
+            </h2>
+            <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+                <div class="accordion-body">
+                    Sankranthi in West Godavari, Andhra Pradesh, is famous for its traditional Kodi Pandalu .
+Bhimavaram, Palakollu, Akividu and surrounding villages are known for these celebrations.
+Thousands of people gather to enjoy the festive atmosphere, although cockfighting and betting face legal restrictions.
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+                            aria-controls="panelsStayOpen-collapseTwo">
+                            About Bhogi
+                        </button>
+                    </h2>
+                    <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+                        <div class="accordion-body">
+                            <strong>Bhogi:</strong>
+1. Bhogi is the first day of the Sankranthi festival.
+2. People celebrate by lighting Bhogi bonfires early in the morning.
+3. People clean and decorate their homes with beautiful rangolis (muggulu).
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false"
+                            aria-controls="panelsStayOpen-collapseThree">
+                            About Kunama
+                        </button>
+                    </h2>
+                    <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+                        <div class="accordion-body">
+                            <strong>kanuma</strong> 1. Kanuma is the third day of the Sankranthi festival.
+2. People worship cows and cattle as a sign of gratitude for their help in farming.
+3. Families celebrate together by preparing delicious traditional foods.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <!-- Footer -->
+    <footer class="container-fluid">
+
+        <div class="row">
+
+            <div class="col-6 col-md-2 mb-3">
+
+                <h5>Web-Tech</h5>
+
+                <ul class="nav flex-column">
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">Home</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">Features</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">Pricing</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">FAQs</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">About</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-6 col-md-2 mb-3">
+
+                <h5>Mahadevapura</h5>
+
+                <ul class="nav flex-column">
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+  <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+</svg></a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">7569065665</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="mailto:harisai@gmail.com" class="nav-link p-0 text-body-secondary">harisai@gmail.com</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+</svg></a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">Telegram</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-6 col-md-2 mb-3">
+
+                <h5>Contact</h5>
+
+                <ul class="nav flex-column">
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">Bangalore</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">S.G. Palya</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">Metro Station</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">560095</a>
+                    </li>
+
+                    <li class="nav-item mb-2">
+                        <a href="#" class="nav-link p-0 text-body-secondary">Karnataka</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-md-5 offset-md-1 mb-3">
+
+                <form>
+
+                    <h5>Book a Free Demo Class</h5>
+
+                    <p>Get updates about our latest courses.</p>
+
+                    <div class="d-flex flex-column flex-sm-row gap-2">
+
+                        <label for="newsletter1" class="visually-hidden">
+                            Email address
+                        </label>
+
+                        <input id="newsletter1"
+                               type="email"
+                               class="form-control"
+                               placeholder="Email address"
+                               required>
+
+                        <button class="btn btn-primary" type="submit">
+                            Book Demo
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <div class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+
+            <p>© 2026 Web-Tech Company, Inc. All rights reserved.</p>
+
+            <ul class="list-unstyled d-flex gap-3 social-icons">
+
+                <!-- Instagram -->
+                <li>
+                    <a href="#" aria-label="Instagram">
+
+                        <svg fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0z"/>
+                        </svg>
+
+                    </a>
+                </li>
+
+                <!-- Facebook -->
+                <li>
+                    <a href="#" aria-label="Facebook">
+
+                        <svg fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+                        </svg>
+
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
